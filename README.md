@@ -1,2 +1,2 @@
-# -gauravsk2001.github.io
+# gauravsk2001.github.io
 Personal academic website

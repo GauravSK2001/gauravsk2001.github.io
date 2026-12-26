@@ -111,6 +111,10 @@ dialog::backdrop{background:rgba(22,24,20,.70)}
 #press time{white-space:nowrap}
 @media(max-width:420px){nav{gap:10px;font-size:12px}nav a{white-space:nowrap}}
 @media(max-width:360px){header{flex-direction:column;justify-content:center;gap:8px;height:92px}nav{width:100%;justify-content:space-between}}
+.about>.eyebrow{flex-direction:column;align-items:flex-start;gap:26px}
+.portrait{display:block;position:relative;overflow:hidden;border-radius:50%;width:min(80%,216px);aspect-ratio:1}
+.portrait img{position:absolute;width:176%;height:auto;left:50%;top:50%;transform:translate(-62.5%,-66%)}
+@media(max-width:760px){.about>.eyebrow{gap:20px}.portrait{width:min(48vw,180px)}}
 </style>
 </head>
 <body id="top">
@@ -137,7 +141,9 @@ dialog::backdrop{background:rgba(22,24,20,.70)}
 </figure>
 </section>
 <section class="block about" id="about" aria-labelledby="bio">
-<div class="eyebrow">About me</div>
+<div class="eyebrow">About me
+<span class="portrait"><img src="gaurav-senthil-kumar.webp" width="1535" height="2048" alt="Gaurav Senthil Kumar smiling under a flowering tree" decoding="async"></span>
+</div>
 <div>
 <h2 id="bio">From Lund to Stockholm</h2>
 <div class="copy"><p>I work at the Department of Astronomy and the Oskar Klein Centre at Stockholm University. I studied physics at Lund University and completed my master’s in astrophysics at the Niels Bohr Institute in Copenhagen.</p>
